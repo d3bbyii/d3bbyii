@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="d3bbyii — vibe coder who makes cute things with code + ai" />
+<img src="assets/header.svg" width="100%" alt="d3bbyii" />
 
 <br/>
 
-<img src="assets/whoami.svg" width="100%" alt="whoami: NCCU student" />
+<img src="assets/whoami.svg" width="100%" alt="whoami" />
 
 <br/><br/>
 
-<b>lately</b> · building our graduation project 🎓 · turning random ideas into tiny web apps with AI<br/>
-<b>now</b> · getting ready for grad school ✦ curious about consulting & bringing tech to people<br/>
-<b>for fun</b> · i make things for holidays, friends, and my own focus problems ♡
+<b>Currently</b> · Building our team's graduation project and preparing for graduate school<br/>
+<b>Interests</b> · AI applications · fintech · product design · tech consulting<br/>
+<b>Approach</b> · Prototype fast with AI, ship to real users, iterate on feedback
 
 <br/>
 
@@ -21,32 +21,32 @@
 <td width="50%" valign="top">
 <img src="assets/card-dear-december.svg" width="100%" alt="Dear December" />
 
-一個線上聖誕倒數日曆：把 12/1–12/24 的 24 則訊息藏進小窗戶，用一個連結送給重要的人 🎄
+線上聖誕倒數日曆。寄件人預先寫好 12/1–12/24 的 24 則訊息，透過一個連結分享，收件人每天打開一扇窗。
 
-<a href="https://dear-dec3mber.vercel.app">try it</a> · <a href="https://github.com/d3bbyii/dear-december">code</a>
+<a href="https://dear-dec3mber.vercel.app">Live demo</a> · <a href="https://github.com/d3bbyii/dear-december">Code</a>
 </td>
 <td width="50%" valign="top">
 <img src="assets/card-koc-lens.svg" width="100%" alt="KOC Lens" />
 
-KOC 貼文可信度分析器：用 LLM 幫你看穿業配文，這篇推薦到底可不可信？🔍
+KOC 貼文可信度分析器。以 LLM 分析社群推薦貼文，評估內容的可信度與業配可能性。
 
-<a href="https://koc-lens.vercel.app">try it</a> · <a href="https://github.com/d3bbyii/koc-lens">code</a>
+<a href="https://koc-lens.vercel.app">Live demo</a> · <a href="https://github.com/d3bbyii/koc-lens">Code</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/card-let-me-see-seat.svg" width="100%" alt="Let Me See Seat" />
 
-線上劃位系統：活動主辦人開好座位圖，大家自己挑位子，不用再拿 Excel 排 💺
+線上劃位系統。主辦方建立座位圖並分享連結，參加者即可自行選位，取代人工排位。
 
-<a href="https://let-me-see-seat.vercel.app">try it</a>
+<a href="https://let-me-see-seat.vercel.app">Live demo</a>
 </td>
 <td width="50%" valign="top">
 <img src="assets/card-tomato-farm.svg" width="100%" alt="Tomato Farm" />
 
-番茄農場：種下一顆番茄開始專注！用電腦視覺判斷你有沒有在專心，分閱讀／開發兩種模式，影像不上傳，還會記下每一輪的專注紀錄 🍅
+結合電腦視覺的番茄鐘。以 MediaPipe 在瀏覽器端偵測專注狀態，提供閱讀與開發兩種模式；影像不離開裝置，並記錄每輪專注歷程。
 
-<a href="https://pomodoro-farm.vercel.app">try it</a>
+<a href="https://pomodoro-farm.vercel.app">Live demo</a>
 </td>
 </tr>
 </table>
@@ -59,7 +59,7 @@ KOC 貼文可信度分析器：用 LLM 幫你看穿業配文，這篇推薦到�
 
 <img src="https://skillicons.dev/icons?i=html,css,js,vite,supabase,vercel,git,github,vscode&perline=9" />
 
-<sub>+ MediaPipe · Chart.js · Vega-Lite · LLM APIs · and a lot of pair-programming with AI ✦</sub>
+<sub>MediaPipe · Chart.js · Vega-Lite · LLM APIs</sub>
 
 <br/><br/>
 
@@ -67,8 +67,8 @@ KOC 貼文可信度分析器：用 LLM 幫你看穿業配文，這篇推薦到�
 
 <br/><br/>
 
-有任何回饋都歡迎聯絡我 <br/>
-<a href="mailto:debbyiiis2@gmail.com">✉ debbyiiis2@gmail.com</a> · <a href="https://github.com/d3bbyii">github</a>
+歡迎合作、實習機會洽詢，或對作品的任何回饋。<br/>
+<a href="mailto:debbyiiis2@gmail.com">debbyiiis2@gmail.com</a> · <a href="https://github.com/d3bbyii">GitHub</a>
 
 <br/><br/>
 
