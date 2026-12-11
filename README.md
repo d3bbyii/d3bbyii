@@ -67,7 +67,7 @@ KOC 貼文可信度分析器：用 LLM 幫你看穿業配文，這篇推薦到�
 
 <br/><br/>
 
-有想法想一起做成小網站，或是用了我的作品有回饋，都歡迎來找我聊 ♡<br/>
+有任何回饋都歡迎聯絡我 <br/>
 <a href="mailto:debbyiiis2@gmail.com">✉ debbyiiis2@gmail.com</a> · <a href="https://github.com/d3bbyii">github</a>
 
 <br/><br/>
