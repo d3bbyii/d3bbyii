@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="assets/whoami.svg" width="100%" alt="whoami: NCCU student, vibe coder, ships side projects for anyone to use" />
+<img src="assets/whoami.svg" width="100%" alt="whoami: NCCU student" />
 
 <br/><br/>
 
